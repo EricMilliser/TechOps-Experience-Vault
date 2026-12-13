@@ -7,4 +7,4 @@ This archive styled around my usage of obsidian notebook was where I was initial
 ## Reflection:
 Experience listed here is still very relevant and shows the rough timeline of skills from 2025-2026. Integrating and/or implementing the followups will be found on repository 
 
-http://github.com/EricMilliser/EMOperationalExperience
+http://github.com/EricMilliser/EMOperationalPortfolio
